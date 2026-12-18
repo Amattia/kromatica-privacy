@@ -84,7 +84,7 @@
   <main class="container">
     <span class="badge">Kromatica • com.kromatica</span>
     <h1>Privacy Policy / Informativa sulla Privacy</h1>
-    <p class="meta">Effective Date / Data di entrata in vigore: December 15, 2026 &bull; Developer: M. Anedda Studio</p>
+    <p class="meta">Effective Date / Data di entrata in vigore: December 18, 2026 &bull; Developer: M. Anedda Studio</p>
 
     <section lang="en">
       <h2>1. Overview (English)</h2>
@@ -111,7 +111,18 @@
       <p>
         Kromatica offers an optional one-time in-app purchase (<code>kromatica_pro_lifetime</code>) to unlock Pro features.
         All payment transactions are handled securely by <strong>Google Play</strong>. Kromatica does not collect, process,
-        or store credit card numbers or billing details; only your unlock entitlement status is cached locally on your device.
+        or store credit card numbers or billing details.
+      </p>
+      <p>
+        <strong>Purchase verification:</strong> to protect against counterfeit purchases, after a purchase and then about once a day
+        the app sends the Google Play <em>purchase token</em>, the product ID and the app package name to a verification service
+        run by the developer on <strong>Google Firebase</strong> (Cloud Functions, EU region). The service asks Google Play whether the purchase
+        is valid and replies only "valid / not valid". Requests are protected by <strong>Firebase App Check</strong> with
+        <strong>Google Play Integrity</strong>, which confirms that the request comes from the genuine app on a genuine device.
+        The purchase token is not linked to your name or email, is not stored in any database and is not logged; Google Cloud keeps
+        only standard technical logs (such as request time and IP address) under
+        <a href="https://policies.google.com/privacy">Google's privacy policy</a>. Your photos are never involved.
+        A signed copy of the purchase receipt is kept locally on your device to unlock Pro features offline.
       </p>
 
       <h2>5. Contact</h2>
@@ -147,8 +158,18 @@
       <h2>4. Acquisti In-App (Google Play Billing)</h2>
       <p>
         Kromatica offre un acquisto in-app opzionale una tantum (<code>kromatica_pro_lifetime</code>) per sbloccare le funzioni Pro.
-        I pagamenti sono gestiti esclusivamente da <strong>Google Play</strong>. Kromatica non raccoglie né memorizza dati di pagamento;
-        sul dispositivo viene salvato solo lo stato di sblocco della licenza.
+        I pagamenti sono gestiti esclusivamente da <strong>Google Play</strong>. Kromatica non raccoglie né memorizza dati di pagamento.
+      </p>
+      <p>
+        <strong>Verifica dell'acquisto:</strong> per proteggersi da acquisti contraffatti, dopo l'acquisto e poi circa una volta al giorno
+        l'app invia il <em>token di acquisto</em> di Google Play, l'ID del prodotto e il nome del pacchetto dell'app a un servizio di verifica
+        gestito dallo sviluppatore su <strong>Google Firebase</strong> (Cloud Functions, regione UE). Il servizio chiede a Google Play se l'acquisto
+        è valido e risponde solo "valido / non valido". Le richieste sono protette da <strong>Firebase App Check</strong> con
+        <strong>Google Play Integrity</strong>, che conferma che la richiesta arriva dall'app originale su un dispositivo autentico.
+        Il token non è associato al tuo nome o email, non è salvato in alcun database e non viene registrato nei log; Google Cloud conserva
+        solo log tecnici standard (come orario della richiesta e indirizzo IP) secondo
+        l'<a href="https://policies.google.com/privacy">informativa di Google</a>. Le tue foto non sono mai coinvolte.
+        Sul dispositivo viene salvata una copia firmata della ricevuta d'acquisto per sbloccare le funzioni Pro anche offline.
       </p>
 
       <h2>5. Contatti</h2>
